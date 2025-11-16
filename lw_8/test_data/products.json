@@ -1,0 +1,55 @@
+{
+  "valid_products": [
+    {
+      "id": 0,
+      "category_id": 1,
+      "title": "Test Product One",
+      "content": "This is test product one content",
+      "price": 100,
+      "old_price": 120,
+      "status": 1,
+      "keywords": "test, product, one",
+      "description": "Test product one description",
+      "hit": 1
+    },
+    {
+      "id": 0,
+      "category_id": 5,
+      "title": "Test Product Two",
+      "content": "This is test product two content",
+      "price": 200,
+      "old_price": 250,
+      "status": 0,
+      "keywords": "test, product, two",
+      "description": "Test product two description",
+      "hit": 0
+    }
+  ],
+  "invalid_products": [
+    {
+      "id": 0,
+      "category_id": 0,
+      "title": "",
+      "content": "Invalid product - wrong category",
+      "price": -100,
+      "old_price": -50,
+      "status": 2,
+      "keywords": "invalid",
+      "description": "Invalid product description",
+      "hit": 2
+    }
+  ],
+  "update_products": [
+    {
+      "category_id": 3,
+      "title": "Updated Test Product",
+      "content": "This is updated test product content",
+      "price": 150,
+      "old_price": 180,
+      "status": 1,
+      "keywords": "updated, test, product",
+      "description": "Updated test product description",
+      "hit": 0
+    }
+  ]
+}
